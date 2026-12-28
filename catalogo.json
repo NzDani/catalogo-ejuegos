@@ -1,9 +1,9 @@
 [
   {
-    "id": "guerrero-h",
-    "title": "El Guerrero H",
-    "file": "guerrero-h.iso",
+    "id": "tekken-6",
+    "title": "Tekken 6",
+    "file": "Tekken 6.iso",
     "url": "https://github.com/NzDani/catalogo-ejuegos/releases/download/v1/prueba.iso",
-    "cover": "https://raw.githubusercontent.com/NzDani/catalogo-ejuegos/main/guerrero-h.jpg"
+    "cover": "https://raw.githubusercontent.com/NzDani/catalogo-ejuegos/main/tekken-6.jpg"
   }
 ]
