@@ -1,9 +1,9 @@
 [
   {
-    "id": "prueba1",
-    "title": "Juego de prueba",
-    "file": "prueba.iso",
-    "url": "https://raw.githubusercontent.com/NzDani/catalogo-ejuegos/main/prueba.iso",
-    "cover": "https://raw.githubusercontent.com/NzDani/catalogo-ejuegos/main/EJUEGOS.jpg"
+    "id": "guerrero-h",
+    "title": "El Guerrero H",
+    "file": "guerrero-h.iso",
+    "url": "https://github.com/NzDani/catalogo-ejuegos/releases/download/v1/prueba.iso",
+    "cover": "https://raw.githubusercontent.com/NzDani/catalogo-ejuegos/main/guerrero-h.jpg"
   }
 ]
