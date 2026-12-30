@@ -7,10 +7,10 @@
     "cover": "https://raw.githubusercontent.com/NzDani/catalogo-ejuegos/main/Br.jpg"
   },
   {
-    "id": "DBZ SHIN BUDOKAI",
+    "id": "DBZ-SHIN-BUDOKAI",
     "title": "DRAGON BALL Z SHIN BUDOKAI",
-    "file": "DRAGON BALL Z SHIN BUDOKAI (ES).cso",
-    "url": "https://github.com/NzDani/catalogo-ejuegos/releases/download/v1/DBZ-SB(Europe)Es.cso",
+    "file": "DRAGON-BALL-Z-SHIN-BUDOKAI-(ES).cso",
+    "url": "https://github.com/NzDani/catalogo-ejuegos/releases/download/v1/DBZ-SB.Europe.Es.cso",
     "cover": "https://raw.githubusercontent.com/NzDani/catalogo-ejuegos/main/DBZSB.jpg"
   }
 ]
